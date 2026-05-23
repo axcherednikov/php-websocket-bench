@@ -1,0 +1,49 @@
+includes:
+    - vendor/phpstan/phpstan-strict-rules/rules.neon
+
+parameters:
+    level: 9
+    scanFiles:
+        - ../php-websocket/websocket.stub.php
+        - stubs/openswoole.stub.php
+    paths:
+        - protocol/amphp.php
+        - protocol/common.php
+        - protocol/openswoole.php
+        - protocol/ratchet.php
+        - protocol/websocket.php
+        - protocol/workerman.php
+        - server-runtime/amphp.php
+        - server-runtime/amphp-subprotocol.php
+        - server-runtime/common.php
+        - server-runtime/openswoole.php
+        - server-runtime/openswoole-subprotocol.php
+        - server-runtime/ratchet.php
+        - server-runtime/ratchet-subprotocol.php
+        - server-runtime/websocket.php
+        - server-runtime/websocket-subprotocol.php
+        - server-runtime/workerman.php
+        - server-runtime/workerman-subprotocol.php
+        - server-runtime/servers/amphp.php
+        - server-runtime/servers/amphp-subprotocol.php
+        - server-runtime/servers/bootstrap.php
+        - server-runtime/servers/openswoole.php
+        - server-runtime/servers/openswoole-subprotocol.php
+        - server-runtime/servers/ratchet.php
+        - server-runtime/servers/ratchet-subprotocol.php
+        - server-runtime/servers/websocket.php
+        - server-runtime/servers/websocket-subprotocol.php
+        - server-runtime/servers/workerman.php
+        - server-runtime/servers/workerman-subprotocol.php
+        - message-runtime/amphp.php
+        - message-runtime/common.php
+        - message-runtime/openswoole.php
+        - message-runtime/tls_proxy.php
+        - message-runtime/websocket.php
+        - message-runtime/workerman.php
+        - message-runtime/servers/amphp.php
+        - message-runtime/servers/bootstrap.php
+        - message-runtime/servers/openswoole.php
+        - message-runtime/servers/websocket.php
+        - message-runtime/servers/workerman.php
+    tmpDir: var/phpstan
